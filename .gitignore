@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environments & secrets
+.env
+
+# Raw datasets & archives
+*.csv
+*.tar.gz
+*.zip
+txt_sentoken/
+
+# Jupyter
+.ipynb_checkpoints/
